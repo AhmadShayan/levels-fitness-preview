@@ -1,0 +1,15 @@
+export const business = {
+  name: "Levels Fitness Studio",
+  shortName: "Levels",
+  tagline: "Rise to the next level.",
+  city: "Johar Town",
+  cityLong: "Johar Town, Lahore",
+  address: "Johar Town, Lahore, Pakistan",
+  phone: "0309 4795547",
+  phoneIntl: "923094795547",
+  rating: 4.5,
+  reviewCount: 153,
+  placeId: "ChIJrdsWbCQBGTkRWWrL8lUft58",
+  hoursSummary: "Open 7 days · Morning and evening slots",
+  googleMapsQuery: "Levels Fitness Studio Johar Town Lahore",
+};
